@@ -21,10 +21,10 @@ All testing was performed ethically and only against intentionally vulnerable sy
 
 ## 🛠 Tools & Environment
 
-- **Operating System: Kali Linux 2025.2  
-- **Target Application: OWASP BWA (bWAPP)  
-- **Network Mode: Host-only  
-- **Tools Used:
+- Operating System: Kali Linux 2025.2  
+- Target Application: OWASP BWA (bWAPP)  
+- Network Mode: Host-only  
+- Tools Used:
   - Burp Suite Community Edition
   - Hydra v9.5
   - Firefox ESR
