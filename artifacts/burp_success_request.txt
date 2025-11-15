@@ -1,0 +1,16 @@
+Burp Suite Intruder – Successful Login Request
+----------------------------------------------
+
+POST /bWAPP/login.php HTTP/1.1
+Host: 192.168.56.102
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 32
+
+login=bee&password=bug&form=submit
+
+Server Response:
+Status: 302 Found
+Location: portal.php
+
+Notes:
+The response length differed from failure responses, confirming valid credentials.
